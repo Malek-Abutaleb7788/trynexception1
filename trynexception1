@@ -1,0 +1,22 @@
+# zero division error
+
+try:
+    num1 = 5
+    num2 = 0
+    output = num1/num2
+
+except ZeroDivisionError:
+    print("error: cannot divide by zero")
+
+# multiple exceptions
+
+try:
+    num1 = float(input("enter first number"))
+    num2 = float(input("enter second number"))
+    output = num1/num2
+
+except ZeroDivisionError:
+    print("error: cannot divide by zero")
+
+except ValueError:
+    print("error: invalid input please enter valid number")
